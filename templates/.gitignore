@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Flask / Database
+instance/
+*.db
+*.sqlite3
+
+# Environment Variables (SECRET KEYS - never upload!)
+.env
+.env.local
+.env.production
+
+# Uploads folder (user uploaded files)
+uploads/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Compiled / Cache
+*.egg-info/
+dist/
+build/
+.cache/
+
+# Logs
+*.log
